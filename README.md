@@ -1,1 +1,1 @@
-# 简单的html页面[web.xintd.kdns.fr]
+# [简单的html页面](web.xintd.kdns.fr)
