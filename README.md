@@ -1,1 +1,1 @@
-# 一些有用的html功能
+# 简单的html页面[web.xintd.kdns.fr]
